@@ -1,5 +1,5 @@
 ### On failure
-If snoing fails it will output ``Snoing has failed, please consult the above error messages or the snoing.log file.``. Above this line snoing should output text explaining why it failed and often give advice on how to solve the error. If this information is not sufficient to solve the problem then email the snoing.log file to the MC group leader.
+If snoing fails it will output ``Snoing has failed, please consult the above error messages or the snoing.log file.``. Above this line snoing should output text explaining why it failed and will often give advice on how to solve the error. If this information is not sufficient to solve the problem then email the snoing.log file to the MC group leader.
 
 ## Known problems
 * On Ubuntu 12 geant4 will not be able to locate the openGL library when installing in graphical mode, you must do so for it. When you have found the location re-run snoing with the verbose ``-v`` [option](Options) and enter the location when prompted.
