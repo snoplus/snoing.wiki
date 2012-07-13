@@ -11,3 +11,8 @@ Now delete the token on snoing finish:
     curl -u <username> -X DELETE https://api.github.com/authorizations/<id>
 
 The former and latter commands must be done locally (need you to type in your github password).
+
+#### snoing
+snoing downloads via (eg):
+
+    curl -H "Authorization: token <token>" -L -o foo.tar.gz https://api.github.com/repos/snoplus/rat/tarball/release-1.00
