@@ -6,3 +6,5 @@ First [install](wiki/Installation) snoing then try one of the [common tasks](wik
 ### Troubleshooting
 First check the [troubleshooting](wiki/Troubleshooting) page for known issues and solutions. Then contact the MC group leader.
 
+### Improving snoing
+To add a package to snoing see [Adding Packages](wiki/Adding-Packages).
