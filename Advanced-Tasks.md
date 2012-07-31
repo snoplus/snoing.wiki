@@ -15,3 +15,6 @@ Snoing by default will continue to install packages to the same directory in the
 
 ### Token authentication
 Snoing provides the option to install using OAuth tokens as authentication (rather than ssh keys or GitHub username/password combinations).  See the [OAuth](https://github.com/pgjones/snoing/wiki/OAuth) page for more.
+
+### Installing on systems without X11 (the grid)
+To remove any dependency on X11 libraries use the ``-x`` option, beware however that this will prevent any graphical parts from working, for example root will not be able to display any graphs.
