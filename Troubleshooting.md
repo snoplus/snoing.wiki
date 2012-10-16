@@ -3,3 +3,4 @@ If snoing fails it will output ``Snoing has failed, please consult the above err
 
 ## Known problems
 * On Ubuntu 12 geant4 will not be able to locate the openGL library when installing in graphical mode, you must do so for it. When you have found the location re-run snoing with the verbose ``-v`` [option](Options) and enter the location when prompted.
+* Root versions < 5.34 will not install on Mac OS 10.8. 
