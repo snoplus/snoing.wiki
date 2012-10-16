@@ -7,6 +7,9 @@ The ``-q`` option allows you to check if a package is installed without changing
 ### Removing a package
 The ``-r`` option will remove a package, if and only if no other packages depend on it.
 
+### Safely updating a package
+The ``-p`` option will update a package and any packages that depend on it. This will not remove any changes made to any *-dev package.
+
 ### Installing dependencies only
 Often it is necessary to install all the required rat libraries in a shared location but not rat. The ``-d`` option will allow you to do this. 
 
