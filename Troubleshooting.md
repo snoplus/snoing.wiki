@@ -86,3 +86,9 @@ rm -rf install
 ```bash
 ./snoing.py rat-dev
 ```
+
+- To use RAT, in a new terminal, you can just type
+```bash
+snoplus
+```
+and the environment needed to run / edit / recompile RAT is up and ready for use.
