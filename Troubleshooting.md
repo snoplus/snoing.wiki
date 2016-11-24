@@ -35,7 +35,7 @@ mkdir -p $SNOING/bin
 
 - Link the gcc versions to this directory (written as one-liner)
 ```bash
-for prog in /usr/local/bin/*-4.9; do ln -s $prog $SNOING/bin/$(basename $prog | sed 's/-4.9//g'); done
+for prog in /usr/bin/*-4.9; do ln -s $prog $SNOING/bin/$(basename $prog | sed 's/-4.9//g'); done
 ```
 
 - Add some functions to your `~/.bashrc` file that will add this to your path, and set the environment variables. This will ensure that when the **`PATH`** is queried, the wanted compiler versions will be used in all circumstances. Functions are used as you do not want these to be in your path when you are not using SNO+ software.
