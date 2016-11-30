@@ -39,6 +39,8 @@ for prog in /usr/bin/*-4.9; do ln -s $prog $SNOING/bin/$(basename $prog | sed 's
 ```
 
 - Add some functions to your `~/.bashrc` file that will add this to your path, and set the environment variables. This will ensure that when the **`PATH`** is queried, the wanted compiler versions will be used in all circumstances. Functions are used as you do not want these to be in your path when you are not using SNO+ software.
+
+**Note:** If you are to use the below functions, *ensure* that you point **`SNOING`** (in the helper function `_snoplus` to the directory containing snoing.
 ```bash
 # ~/.bashrc
 
@@ -66,7 +68,7 @@ function snoing {
 function snoplus {
     printf "%-25s" "Loading SNO+ Environment..."
     _snoplus
-    cd $SNOING/install/env_rat-dev.sh >/dev/null
+    source $SNOING/install/env_rat-dev.sh >/dev/null
     [[ $? == 0 ]] && printf "done\n" || printf "failed\n"
 }
 ```
